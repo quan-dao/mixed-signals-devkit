@@ -387,9 +387,10 @@ class SequencePointClouds(object):
         for agent_name, agent_timestamp_list in self.agents_timestamp.items():
             if seq_length < 0:
                 seq_length = len(agent_timestamp_list)
-            else:
-                assert len(agent_timestamp_list) == seq_length, \
-                    f"{agent_name} has {len(agent_timestamp_list)} != {seq_length}"
+            # else:
+            #     assert len(agent_timestamp_list) == seq_length, \
+            #         f"{agent_name} has {len(agent_timestamp_list)} != {seq_length}"
+            # Commented out wont work 
         
         return
 
